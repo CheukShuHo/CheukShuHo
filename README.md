@@ -32,33 +32,33 @@
 <table align="center" width="100%">
   <tr>
     <td width="50%" align="center" valign="top">
-      <img width="100%" src="https://github-readme-stats.vercel.app/api?username=2246250622&count_private=true&show_icons=true&theme=react&hide_border=true" alt="github stats"/>
+      <img width="100%" src="https://github-readme-stats.vercel.app/api?username=CheukShuHo&count_private=true&show_icons=true&theme=react&hide_border=true" alt="github stats"/>
     </td>
     <td width="50%" align="center" valign="top">
-      <img width="100%" src="https://streak-stats.demolab.com/?user=2246250622&theme=react&hide_border=true" alt="github streak"/>
+      <img width="100%" src="https://streak-stats.demolab.com/?user=CheukShuHo&theme=react&hide_border=true" alt="github streak"/>
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph-delta.vercel.app/graph?username=2246250622&bg_color=21232a&color=a8eeff&line=61dafb&point=f0fcff&area=true&hide_border=true&custom_title=Contributions%20·%20last%2031%20days%20(Sep–Oct%202026)&days=31" alt="activity graph last 31 days Sep–Oct 2026"/>
+  <img width="100%" src="https://github-readme-activity-graph-delta.vercel.app/graph?username=CheukShuHo&bg_color=21232a&color=a8eeff&line=61dafb&point=f0fcff&area=true&hide_border=true&custom_title=Contributions%20·%20last%2031%20days%20(Sep–Oct%202026)&days=31" alt="activity graph last 31 days Sep–Oct 2026"/>
 </p>
 
 <table align="center">
   <tr>
     <td align="center" valign="top">
-      <img width="400" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=2246250622&theme=react" alt="summary stats"/>
+      <img width="400" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=CheukShuHo&theme=react" alt="summary stats"/>
     </td>
     <td align="center" valign="top">
-      <img width="400" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=2246250622&theme=react&utcOffset=8" alt="productive time"/>
+      <img width="400" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=CheukShuHo&theme=react&utcOffset=8" alt="productive time"/>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top">
-      <img width="400" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=2246250622&theme=react" alt="repos per language"/>
+      <img width="400" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=CheukShuHo&theme=react" alt="repos per language"/>
     </td>
     <td align="center" valign="top">
-      <img width="400" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=2246250622&theme=react" alt="most commit language"/>
+      <img width="400" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=CheukShuHo&theme=react" alt="most commit language"/>
     </td>
   </tr>
 </table>
@@ -139,11 +139,11 @@
 
 <!-- Main row excludes Issues/PR/Reviews so the highlight row below is not duplicated. -->
 <p align="center">
-  <img src="https://trophy.ryglcloud.net/?username=2246250622&theme=onedark&no-bg=true&no-frame=true&column=7&title=-Issues,-PullRequest,-Reviews" alt="GitHub trophies"/>
+  <img src="https://trophy.ryglcloud.net/?username=CheukShuHo&theme=onedark&no-bg=true&no-frame=true&column=7&title=-Issues,-PullRequest,-Reviews" alt="GitHub trophies"/>
 </p>
 
 <p align="center">
-  <img src="https://trophy.ryglcloud.net/?username=2246250622&theme=onedark&no-bg=true&no-frame=true&column=3&margin-w=15&margin-h=15&title=Issues,PullRequest,Reviews" width="770" alt="Issues, Pull Request, and Reviews trophies"/>
+  <img src="https://trophy.ryglcloud.net/?username=CheukShuHo&theme=onedark&no-bg=true&no-frame=true&column=3&margin-w=15&margin-h=15&title=Issues,PullRequest,Reviews" width="770" alt="Issues, Pull Request, and Reviews trophies"/>
 </p>
 
 ### 🐍 Contribution Snake
@@ -155,9 +155,9 @@
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/2246250622/2246250622@output/github-contribution-grid-snake-dark.svg?v=blue3">
-  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/2246250622/2246250622@output/github-contribution-grid-snake.svg?v=blue3">
-  <img width="100%" alt="GitHub contribution snake · Oct 2025 to Oct 2026" src="https://cdn.jsdelivr.net/gh/2246250622/2246250622@output/github-contribution-grid-snake.svg?v=blue3">
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/CheukShuHo/CheukShuHo@output/github-contribution-grid-snake-dark.svg?v=blue3">
+  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/CheukShuHo/CheukShuHo@output/github-contribution-grid-snake.svg?v=blue3">
+  <img width="100%" alt="GitHub contribution snake · Oct 2025 to Oct 2026" src="https://cdn.jsdelivr.net/gh/CheukShuHo/CheukShuHo@output/github-contribution-grid-snake.svg?v=blue3">
 </picture>
 </p>
 
@@ -175,7 +175,7 @@
 ### 🧊 3D Contribution Graph
 
 <p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/2246250622/2246250622/main/profile-3d-contrib/profile-night-rainbow.svg" alt="GitHub 3D contribution graph"/>
+  <img width="100%" src="https://raw.githubusercontent.com/CheukShuHo/CheukShuHo/main/profile-3d-contrib/profile-night-rainbow.svg" alt="GitHub 3D contribution graph"/>
 </p>
 
 ### 👀 Visitor Info
